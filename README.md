@@ -11,7 +11,7 @@ and its website or bot is told when the money has arrived. Customer money goes *
 and never passes through this site.
 One **Express** server, one **SQLite** file, plain JavaScript. No build step and no framework.
 
-🌐 **Live:** [colombus.64.247.190.40.sslip.io](https://colombus.64.247.190.40.sslip.io) · 📘 **API docs:** [/?v=docs](https://colombus.64.247.190.40.sslip.io/?v=docs) · 💬 **Telegram:** [@AbtColombus](https://t.me/AbtColombus)
+🌐 **Live:** [colombusapi.online](https://colombusapi.online) · 📘 **API docs:** [/?v=docs](https://colombusapi.online/?v=docs) · 💬 **Telegram:** [@AbtColombus](https://t.me/AbtColombus)
 
 ![Node](https://img.shields.io/badge/Node-%E2%89%A522.13-3C873A?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white)
@@ -79,11 +79,11 @@ click one to open the site, where it plays with a **Hindi or English voice**, ca
 
 ### Connect an app and get the API key
 
-[![Connect Apps video: pick the app, allow email alerts, fill the form, copy the API key, test with one rupee](docs/images/howto-connect.webp)](https://colombus.64.247.190.40.sslip.io/?v=apps)
+[![Connect Apps video: pick the app, allow email alerts, fill the form, copy the API key, test with one rupee](docs/images/howto-connect.webp)](https://colombusapi.online/?v=apps)
 
 ### Take the first payment
 
-[![First payment video: make a link, send it, the customer pays, it confirms itself, or do it from code](docs/images/howto-first-payment.webp)](https://colombus.64.247.190.40.sslip.io)
+[![First payment video: make a link, send it, the customer pays, it confirms itself, or do it from code](docs/images/howto-first-payment.webp)](https://colombusapi.online)
 
 Both are drawn live in HTML, not recorded: [`public/js/video-scenes.js`](public/js/video-scenes.js) holds the steps and
 [`public/js/video-player.js`](public/js/video-player.js) the player. The owner can put another video in their place from **Admin > Videos**.
@@ -171,7 +171,7 @@ Phone alerts stop when the phone is off. Banks may stop SMS for small payments, 
 ## API in one minute
 
 ```bash
-BASE=https://colombus.64.247.190.40.sslip.io
+BASE=https://colombusapi.online
 
 # 1. Make a QR. Show the returned "amount" to the customer, with its paise.
 curl -X POST $BASE/api/v1/create-qr -H "X-API-Key: YOUR_API_KEY" -d amount=499

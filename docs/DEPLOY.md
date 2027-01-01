@@ -36,11 +36,14 @@ Other projects may run on the same server. Touch only `colombus-gateway`.
 
 ## Your own domain
 
-1. Point the A record of the domain to the server.
-2. `GW_HOST=pay.example.com bash deploy/push.sh`
+The live address is **colombusapi.online**. To move to another one:
+
+1. Point the A record of the domain, and of `www`, to the server.
+2. `GW_HOST=pay.example.com bash deploy/push.sh`. The address is checked and gets its certificate first; if that fails, nothing changes. Later updates remember it.
 3. In Google Cloud, add the new address to the web client (authorised JavaScript origin) and change the links on the Branding page.
 4. Tell the shops: the address in their code, their payment links and their phone alert links change with the domain.
 
+`www` opens the same site. Earlier addresses keep answering the API and the phone alerts, and their pages move to the new address.
 Addresses ending in `sslip.io` are hidden from search engines. With a real domain the site can be found.
 
 ## Copies

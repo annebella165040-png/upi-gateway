@@ -14,6 +14,7 @@ The website has its own Changelog page for customers (**Admin > Updates**). This
 - A button to make a copy of the database at any time.
 
 ### Changed
+- The website moved to its own domain, colombusapi.online. `deploy/push.sh` takes a new address with `GW_HOST`, remembers it, and keeps the earlier ones working.
 - New colours, made from the blue of the logo.
 - The admin page opens with a menu of its own and works on phones.
 - The video window has round corners and red, yellow and green dots, and so do the code windows inside the videos.
