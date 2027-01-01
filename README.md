@@ -30,6 +30,7 @@ One **Express** server, one **SQLite** file, plain JavaScript. No build step and
 ## Contents
 
 - [What is inside](#what-is-inside)
+- [How-to videos](#how-to-videos)
 - [Screenshots](#screenshots)
 - [How a payment is confirmed](#how-a-payment-is-confirmed)
 - [Which apps work](#which-apps-work)
@@ -68,6 +69,24 @@ One **Express** server, one **SQLite** file, plain JavaScript. No build step and
 - 🏷️ **Plans and coupons**, sold by UPI through the gateway itself or paid from a wallet.
 - 🗄️ **Nightly copies** of the database for 14 days, and a button to make one now.
 - 📝 **Activity log:** who did what, and when.
+
+---
+
+## How-to videos
+
+Two short videos on the website show the whole job. Here they move a little faster and without sound;
+click one to open the site, where it plays with a **Hindi or English voice**, captions, steps and full screen.
+
+### Connect an app and get the API key
+
+[![Connect Apps video: pick the app, allow email alerts, fill the form, copy the API key, test with one rupee](docs/images/howto-connect.webp)](https://colombus.64.247.190.40.sslip.io/?v=apps)
+
+### Take the first payment
+
+[![First payment video: make a link, send it, the customer pays, it confirms itself, or do it from code](docs/images/howto-first-payment.webp)](https://colombus.64.247.190.40.sslip.io)
+
+Both are drawn live in HTML, not recorded: [`public/js/video-scenes.js`](public/js/video-scenes.js) holds the steps and
+[`public/js/video-player.js`](public/js/video-player.js) the player. The owner can put another video in their place from **Admin > Videos**.
 
 ---
 

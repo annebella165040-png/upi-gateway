@@ -16,6 +16,7 @@ The website has its own Changelog page for customers (**Admin > Updates**). This
 ### Changed
 - New colours, made from the blue of the logo.
 - The admin page opens with a menu of its own and works on phones.
+- The video window has round corners and red, yellow and green dots, and so do the code windows inside the videos.
 
 ## 1.0.0 (1 January 2027)
 
