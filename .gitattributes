@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+*.mp3 binary
+*.webp binary
+*.png binary
+package-lock.json -diff linguist-generated
+public/js/video-tracks.js linguist-generated

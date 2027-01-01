@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>{{> partials/head.html}}{{> partials/app.html}}<link rel="preload" href="/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/login.css"></head>
+<body data-view="{{VIEW}}">
+{{> partials/icons.html}}
+<div class="wrap">
+  <section class="left"><a class="lb" href="/"><img src="/img/logo.svg" alt="" width="52" height="52"><span>{{FULLNAME}}</span></a>
+    <div><h2>Your QR.<br><em>Your bank.</em><br>Confirmed.</h2><p>Show a UPI QR on your website or bot and know who paid, without asking for a UTR.</p></div>
+    <ul><li><span><svg class="i"><use href="#i-bolt"/></svg></span><div><b>Checked as it happens</b><small>Open orders are checked every few seconds</small></div></li><li><span><svg class="i"><use href="#i-shield"/></svg></span><div><b>One payment, one order</b><small>The same UTR never counts twice</small></div></li><li><span><svg class="i"><use href="#i-bank"/></svg></span><div><b>Money goes to you</b><small>Straight to your own UPI ID</small></div></li></ul>
+  </section>
+  <main class="panel" id="panel"></main>
+</div>
+<script type="module" src="/js/login.js"></script>
+</body>
+</html>

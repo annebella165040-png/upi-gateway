@@ -1,0 +1,55 @@
+<div class="hero">
+  <div class="hero-g">
+    <div class="hero-l">
+      <div class="kick"><svg class="i"><use href="#i-check"/></svg>UPI payment gateway</div>
+      <h1>Show a QR.<br>Get it <em>confirmed</em><br>in seconds.</h1>
+      <p>Your customer scans and pays from any UPI app. Your website or bot gets <b>PAID</b> with the order ID. No UTR to type, no screenshots, nothing to check by hand.</p>
+      <div class="hero-b"><a class="btn red" href="/?v=signup" data-start>Start free <svg class="i"><use href="#i-arrow"/></svg></a><button type="button" class="btn ghost" data-demo>Pay ₹1 live demo</button></div>
+      <ul class="trust"><li><span data-appcount>12</span> apps &amp; banks</li><li>Order-ID verify</li><li>Your own UPI</li></ul>
+    </div>
+    <div class="hero-r" id="heroPhone" aria-hidden="true">
+      <div class="ph"><div class="ph-s"><div class="ph-n"></div>
+        <div class="ph-a"><small>Asha Store</small><span class="oid">CLB7KQ2MX9RTA4P</span><strong>₹499.37</strong><div class="ph-q"><svg id="heroQr" viewBox="0 0 29 29" shape-rendering="crispEdges"></svg><img src="/img/logo.svg" alt=""><i class="laser"></i></div><span class="pw"><i class="dot"></i>Waiting for payment</span></div>
+        <div class="ph-d"><span class="tick"><svg class="i"><use href="#i-check"/></svg></span><b>Payment received</b><small>₹499.37 · verified</small></div>
+      </div></div>
+      <div class="fl f1"><span class="g">PAID</span><div><b>CLB7KQ2MX9RTA4P</b><small>₹499.37 · matched</small></div></div>
+      <div class="fl f2"><span>&lt;/&gt;</span><div><b>/api/v1/verify</b><small>"status": "PAID"</small></div></div>
+      <div class="fl f3"><span class="r">UPI</span><div><b>Any UPI app</b><small>PhonePe · GPay · Paytm</small></div></div>
+    </div>
+  </div>
+  <div class="marq" id="marq"><div class="marq-t"></div></div>
+</div>
+<div class="strip" id="strip"></div>
+<div class="sec">How it works</div>
+<div class="how" id="how">
+  <div class="how-t" role="tablist"><button type="button" role="tab" aria-selected="true"><span>1</span><b>Connect your app</b></button><button type="button" role="tab" aria-selected="false"><span>2</span><b>Create a QR</b></button><button type="button" role="tab" aria-selected="false"><span>3</span><b>Get it confirmed</b></button></div>
+  <div class="how-s on" role="tabpanel"><div class="how-i"><svg viewBox="0 0 440 210"><rect x="62" y="24" width="112" height="162" class="p"/><path d="M80 44h34v34H80zM122 86h34v34h-34z" class="r"/><path d="M122 44h34v34h-34zM80 86h34v34H80z" class="k"/><path d="M80 130h76v10H80zM80 148h52v10H80z" class="s"/><path d="M175 106h78" class="w"/><circle cx="214" cy="106" r="7" class="r mv"/><rect x="254" y="72" width="122" height="68" class="k"/><text x="315" y="100" class="t">API KEY</text><text x="315" y="122" class="t2">HDF_7c1e…</text></svg></div><div class="how-x"><em>01</em><h3>Connect your app</h3><p>Link your own FamPay, Paytm, BharatPe, PhonePe or bank account in a few minutes. Each one gets its own API key.</p></div></div>
+  <div class="how-s" role="tabpanel"><div class="how-i"><svg viewBox="0 0 440 210"><rect x="40" y="62" width="150" height="86" class="k"/><text x="56" y="90" class="t l">POST create-qr</text><text x="56" y="110" class="t3 l">amount: 499</text><text x="56" y="128" class="t2 l">200 OK</text><path d="M191 105h62" class="w"/><circle cx="222" cy="105" r="7" class="r mv"/><rect x="256" y="24" width="140" height="162" class="p"/><g id="howQr" transform="translate(278 42) scale(3.3)" class="q"></g><rect x="292" y="152" width="68" height="18" class="r"/><text x="326" y="165" class="t">₹499.37</text></svg></div><div class="how-x"><em>02</em><h3>Create a QR</h3><p>Send the amount, get a QR, a ready payment page and an order ID. Every open order gets its own exact amount.</p></div></div>
+  <div class="how-s" role="tabpanel"><div class="how-i"><svg viewBox="0 0 440 210"><rect x="36" y="66" width="104" height="78" class="p"/><path d="M58 92h60M58 106h60M58 120h34" class="ln"/><path d="M141 105h46" class="w"/><circle cx="164" cy="105" r="6" class="r mv"/><rect x="188" y="62" width="86" height="86" class="r"/><path d="M212 106l13 13 25-27" class="ck"/><path d="M275 105h46" class="w"/><circle cx="298" cy="105" r="6" class="r mv"/><rect x="322" y="66" width="88" height="78" class="k"/><text x="366" y="102" class="t">ORDER</text><text x="366" y="122" class="t g">PAID</text></svg></div><div class="how-x"><em>03</em><h3>Get it confirmed</h3><p>The payment is matched to your order ID from your own bank or app. Ask the verify API, or let a signed webhook tell you.</p></div></div>
+</div>
+<div id="homeVideo" hidden></div>
+<div class="sec">What happens on every payment</div>
+<div class="flow">
+  <div class="fn"><span><svg class="i"><use href="#i-phone"/></svg></span><div><b>Customer</b><small>Scans the QR or taps a UPI app</small></div></div><i class="wire"></i>
+  <div class="fn"><span><svg class="i"><use href="#i-bank"/></svg></span><div><b>Your UPI / bank</b><small>Money lands in your own account</small></div></div><i class="wire"></i>
+  <div class="fn rd"><span><img src="/img/logo.svg" alt="" width="26" height="26"></span><div><b>{{NAME}} checks</b><small>Matches it to your order ID</small></div></div><i class="wire"></i>
+  <div class="fn bk"><span><svg class="i"><use href="#i-check"/></svg></span><div><b>Your app: PAID</b><small>Deliver the order at once</small></div></div>
+</div>
+<div class="duo">
+  <div class="dc bk"><div class="lab"><i class="dot"></i>{{NAME}} Wallet</div><h3>Plan money and rewards, one place.</h3><p>Add money once and pay your plan from it. Referral rewards come here too, and you can withdraw those to your own UPI.</p><div class="wbox"><div><small>Example balance</small><strong>₹1,250.00</strong></div><span>₹</span></div><a class="btn red" href="/?v=wallet" data-v="wallet">Open {{NAME}} Wallet</a></div>
+  <div class="dc"><div class="lab red"><i class="dot"></i>Safe by design</div><h3>Built to stop fraud.</h3><ul class="sq"><li><b>One payment, one order.</b> The same UTR never confirms twice.</li><li><b>Real bank alerts only.</b> Forged and forwarded emails are refused.</li><li><b>Locked details.</b> App passwords and keys are encrypted and never shown again.</li><li><b>Straight to your account.</b> Customer money never passes through us.</li></ul></div>
+</div>
+<div class="sec">Live demo</div>
+<div class="demo"><div class="demo-l"><div class="lab red"><i class="dot"></i>Live</div><h3>Open a checkout and watch it confirm.</h3><p>The same payment page your customers will see, with a QR, a timer and UPI app buttons. When it is confirmed, it changes by itself.</p><button type="button" class="btn ink" data-demo>Start live demo <svg class="i"><use href="#i-arrow"/></svg></button><small id="demoNote"></small></div>
+<div class="demo-r"><div><span>1</span><p><b>Open checkout</b><small>QR + app buttons</small></p></div><div><span>2</span><p><b>Pay ₹1</b><small>Any UPI app</small></p></div><div class="ok"><span><svg class="i"><use href="#i-check"/></svg></span><p><b>Confirmed</b><small>Back here, by itself</small></p></div></div></div>
+<div class="sec">Why {{NAME}}</div>
+<div class="feat">
+  <div><svg class="i"><use href="#i-lock"/></svg><b>No UTR needed</b><p>Customers just pay. Your order ID is all you need to confirm it.</p></div>
+  <div><svg class="i"><use href="#i-bolt"/></svg><b>Checks as it happens</b><p>Open orders are checked every few seconds, and once more before they end.</p></div>
+  <div><svg class="i"><use href="#i-shield"/></svg><b>No double counting</b><p>One payment can confirm one order only, even if the alert comes twice.</p></div>
+  <div><svg class="i"><use href="#i-grid"/></svg><b><span data-appcount>12</span> apps &amp; banks</b><p>FamPay, Paytm, BharatPe, PhonePe, Kotak, Slice, HDFC and more.</p></div>
+  <div><svg class="i"><use href="#i-code"/></svg><b>Just 2 APIs</b><p><span>create-qr</span> to start, <span>verify</span> to confirm. That is all.</p></div>
+  <div><svg class="i"><use href="#i-wallet"/></svg><b>Money stays yours</b><p>Payments go to your own UPI ID. We take no cut from them.</p></div>
+</div>
+<div class="sec">Pricing</div>
+<div class="pstrip"><svg class="i"><use href="#i-tag"/></svg><b id="priceLine">Start on the Free plan. No fee on payments.</b><a class="btn white" href="/?v=pricing" data-v="pricing">See pricing</a></div>

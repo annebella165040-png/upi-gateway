@@ -1,0 +1,27 @@
+Colombus UPI Gateway
+Copyright (c) 2027 Colombus UPI Gateway. All rights reserved.
+
+This software, its source code, design, texts, pictures and voice recordings
+("the Software") are private property.
+
+1. No part of the Software may be copied, published, sold, rented, sublicensed
+   or given to anyone else, in full or in part, without written permission from
+   the copyright holder.
+
+2. People who were given access to this repository by the copyright holder may
+   read, run and change the Software only to work on, host or operate the
+   copyright holder's own website.
+
+3. The files that the website offers for download to its users (the folder
+   "sdk-src") may be used and changed by those users to connect their own
+   websites, shops and bots to a Colombus UPI Gateway.
+
+4. Packages, fonts, names and logos of other people stay under their own
+   licences and belong to their owners. See THIRD-PARTY.md.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

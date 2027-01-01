@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "voices": {
+  "hi": {
+   "name": "hi-IN-SwaraNeural",
+   "rate": "+5%"
+  },
+  "en": {
+   "name": "en-IN-NeerjaExpressiveNeural",
+   "rate": "+2%"
+  }
+ },
+ "videos": {
+  "connect": [
+   {
+    "end": 5.6,
+    "lines": [
+     {
+      "scene": [
+       0.3,
+       1.9
+      ],
+      "hi": [
+       "सबसे पहले, Connect Apps खोलें।",
+       "Sabse pehle, Connect Apps kholein."
+      ],
+      "en": [
+       "First, open Connect Apps.",
+       "First, open Connect Apps."
+      ]
+     },
+     {
+      "scene": [
+       1.9,
+       4.4
+      ],
+      "hi": [
+       "अपना bank या UPI app चुनें, और Connect Now दबाएँ।",
+       "Apna bank ya UPI app chunein, aur Connect Now dabayein."
+      ],
+      "en": [
+       "Choose your bank or UPI app, and press Connect Now.",
+       "Choose your bank or UPI app, and press Connect Now."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 10.6,
+    "lines": [
+     {
+      "scene": [
+       0.4,
+       2.8
+      ],
+      "hi": [
+       "अपने bank की app में, पैसा आने के email alerts चालू करें।",
+       "Apne bank ki app mein, paisa aane ke email alerts chalu karein."
+      ],
+      "en": [
+       "In your bank's app, turn on email alerts for money received.",
+       "In your bank's app, turn on email alerts for money received."
+      ]
+     },
+     {
+      "scene": [
+       3.2,
+       5.8
+      ],
+      "hi": [
+       "फिर Google account में, two step verification चालू करें।",
+       "Phir Google account mein, 2-Step Verification chalu karein."
+      ],
+      "en": [
+       "Then, in your Google account, turn on two step verification.",
+       "Then, in your Google account, turn on two step verification."
+      ]
+     },
+     {
+      "scene": [
+       6,
+       9.8
+      ],
+      "hi": [
+       "अब App passwords खोलें, एक password बनाएँ, और उसे copy करें।",
+       "Ab App passwords kholein, ek password banayein, aur use copy karein."
+      ],
+      "en": [
+       "Now open App passwords, create one, and copy it.",
+       "Now open App passwords, create one, and copy it."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 8.8,
+    "lines": [
+     {
+      "scene": [
+       0.5,
+       3.4
+      ],
+      "hi": [
+       "अब form में अपनी UPI ID, और दुकान का नाम लिखें।",
+       "Ab form mein apni UPI ID, aur dukaan ka naam likhein."
+      ],
+      "en": [
+       "Back in the form, type your UPI ID, and your shop name.",
+       "Back in the form, type your UPI ID, and your shop name."
+      ]
+     },
+     {
+      "scene": [
+       3.5,
+       6.6
+      ],
+      "hi": [
+       "अपना Gmail डालें, app password paste करें, और Connect दबाएँ।",
+       "Apna Gmail daalein, app password paste karein, aur Connect dabayein."
+      ],
+      "en": [
+       "Add your Gmail, paste the app password, and press Connect.",
+       "Add your Gmail, paste the app password, and press Connect."
+      ]
+     },
+     {
+      "scene": [
+       6.8,
+       8.4
+      ],
+      "hi": [
+       "हम सिर्फ़ payment वाले email पढ़ते हैं।",
+       "Hum sirf payment wale email padhte hain."
+      ],
+      "en": [
+       "We only read the payment emails.",
+       "We only read the payment emails."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 6.8,
+    "lines": [
+     {
+      "scene": [
+       0.4,
+       3
+      ],
+      "hi": [
+       "आपकी API key तैयार है। इसे copy करके, सिर्फ़ अपने server पर रखें।",
+       "Aapki API key taiyar hai. Ise copy karke, sirf apne server par rakhein."
+      ],
+      "en": [
+       "Your API key is ready. Copy it, and keep it only on your server.",
+       "Your API key is ready. Copy it, and keep it only on your server."
+      ]
+     },
+     {
+      "scene": [
+       3.4,
+       6.2
+      ],
+      "hi": [
+       "अब status में, Waiting for first alert दिखेगा। यह normal है।",
+       "Ab status mein, Waiting for first alert dikhega. Yeh normal hai."
+      ],
+      "en": [
+       "The status now says, waiting for first alert. That is normal.",
+       "The status now says, waiting for first alert. That is normal."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 11,
+    "lines": [
+     {
+      "scene": [
+       0.3,
+       3
+      ],
+      "hi": [
+       "अब Manage खोलें, और एक रुपये वाला test दबाएँ।",
+       "Ab Manage kholein, aur ₹1 wala test dabayein."
+      ],
+      "en": [
+       "Now open Manage, and press Test with one rupee.",
+       "Now open Manage, and press Test with one rupee."
+      ]
+     },
+     {
+      "scene": [
+       3.2,
+       5.8
+      ],
+      "hi": [
+       "किसी दूसरे account से, QR code पर payment करें।",
+       "Kisi doosre account se, QR code par payment karein."
+      ],
+      "en": [
+       "Pay the QR code from another account.",
+       "Pay the QR code from another account."
+      ]
+     },
+     {
+      "scene": [
+       6.2,
+       9.8
+      ],
+      "hi": [
+       "Bank का email आते ही, आपका app Connected हो जाएगा।",
+       "Bank ka email aate hi, aapka app Connected ho jayega."
+      ],
+      "en": [
+       "As soon as the bank's email arrives, your app is connected.",
+       "As soon as the bank's email arrives, your app is connected."
+      ]
+     }
+    ]
+   }
+  ],
+  "first": [
+   {
+    "end": 6.8,
+    "lines": [
+     {
+      "scene": [
+       0.3,
+       1.9
+      ],
+      "hi": [
+       "Payment Page खोलें, और New link दबाएँ।",
+       "Payment Page kholein, aur New link dabayein."
+      ],
+      "en": [
+       "Open Payment Page, and press New link.",
+       "Open Payment Page, and press New link."
+      ]
+     },
+     {
+      "scene": [
+       2.1,
+       5.6
+      ],
+      "hi": [
+       "लिखें कि payment किसलिए है, amount डालें, और Create link दबाएँ।",
+       "Likhein ki payment kisliye hai, amount daalein, aur Create link dabayein."
+      ],
+      "en": [
+       "Type what it is for, add the amount, and press Create link.",
+       "Type what it is for, add the amount, and press Create link."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 5.4,
+    "lines": [
+     {
+      "scene": [
+       0.3,
+       4.4
+      ],
+      "hi": [
+       "अब link copy करें, और WhatsApp, Telegram या Instagram पर भेज दें।",
+       "Ab link copy karein, aur WhatsApp, Telegram ya Instagram par bhej dein."
+      ],
+      "en": [
+       "Copy the link, and send it on WhatsApp, Telegram, or Instagram.",
+       "Copy the link, and send it on WhatsApp, Telegram, or Instagram."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 7.6,
+    "lines": [
+     {
+      "scene": [
+       0.4,
+       4.6
+      ],
+      "hi": [
+       "Customer link खोलकर QR code scan करता है, और किसी भी UPI app से pay करता है।",
+       "Customer link kholkar QR code scan karta hai, aur kisi bhi UPI app se pay karta hai."
+      ],
+      "en": [
+       "Your customer opens the link, scans the QR code, and pays from any UPI app.",
+       "Your customer opens the link, scans the QR code, and pays from any UPI app."
+      ]
+     },
+     {
+      "scene": [
+       4.9,
+       7
+      ],
+      "hi": [
+       "पैसा सीधे आपके bank में आता है।",
+       "Paisa seedhe aapke bank mein aata hai."
+      ],
+      "en": [
+       "The money goes straight to your own bank.",
+       "The money goes straight to your own bank."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 8.2,
+    "lines": [
+     {
+      "scene": [
+       0.4,
+       3.4
+      ],
+      "hi": [
+       "Payment अपने आप match होती है। न screenshot चाहिए, न UTR लिखना पड़ता है।",
+       "Payment apne aap match hoti hai. Na screenshot chahiye, na UTR likhna padta hai."
+      ],
+      "en": [
+       "The payment is matched by itself. No screenshot, and no UTR to type.",
+       "The payment is matched by itself. No screenshot, and no UTR to type."
+      ]
+     },
+     {
+      "scene": [
+       3.8,
+       7.6
+      ],
+      "hi": [
+       "Transactions में, हर payment अपनी order ID और UTR के साथ दिखती है।",
+       "Transactions mein, har payment apni order ID aur UTR ke saath dikhti hai."
+      ],
+      "en": [
+       "In Transactions, you see every payment, with its order ID and UTR.",
+       "In Transactions, you see every payment, with its order ID and UTR."
+      ]
+     }
+    ]
+   },
+   {
+    "end": 9.4,
+    "lines": [
+     {
+      "scene": [
+       0.4,
+       4.2
+      ],
+      "hi": [
+       "आपकी website या bot है? तो API key के साथ, create QR को amount भेजें।",
+       "Aapki website ya bot hai? To API key ke saath, create-qr ko amount bhejein."
+      ],
+      "en": [
+       "Have a website or a bot? Send the amount to create QR, with your API key.",
+       "Have a website or a bot? Send the amount to create QR, with your API key."
+      ]
+     },
+     {
+      "scene": [
+       4.6,
+       8.6
+      ],
+      "hi": [
+       "फिर verify से पूछें। Status PAID होते ही, order दे दें।",
+       "Phir verify se poochhein. Status PAID hote hi, order de dein."
+      ],
+      "en": [
+       "Then ask verify. When the status is PAID, deliver the order.",
+       "Then ask verify. When the status is PAID, deliver the order."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>{{> partials/head.html}}{{> partials/app.html}}<link rel="preload" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/app.css"><link rel="stylesheet" href="/css/views.css"><link rel="stylesheet" href="/css/video.css"><script src="/js/theme.js"></script></head>
+<body data-view="{{VIEW}}" data-in="{{IN}}" data-admin="{{ADMIN}}">
+<a class="skip" href="#main">Skip to content</a>
+{{> partials/icons.html}}
+<header class="top"><a class="brand" href="/" data-v="home"><img src="/img/logo.svg" alt="" width="32" height="32"><b>{{FULLNAME}}</b></a><button type="button" class="ic" data-theme-btn aria-label="Dark or light"><svg class="i"><use href="#i-moon"/></svg></button><button type="button" class="ic box" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button></header>
+<div class="veil" id="veil"></div>
+<aside class="side" id="side">
+  <div class="side-h"><a class="brand" href="/" data-v="home"><img src="/img/logo.svg" alt="" width="32" height="32"><b>{{FULLNAME}}</b></a></div>
+  <nav class="nav" aria-label="Main">
+    <a href="/" data-v="home"><svg class="i"><use href="#i-home"/></svg>Home</a>
+    <a href="/?v=dashboard" data-v="dashboard"><svg class="i"><use href="#i-chart"/></svg>Dashboard</a>
+    <div class="ng">Payments</div>
+    <a href="/?v=transactions" data-v="transactions"><svg class="i"><use href="#i-receipt"/></svg>Transactions</a>
+    <a href="/?v=wallet" data-v="wallet"><svg class="i"><use href="#i-wallet"/></svg>{{NAME}} Wallet</a>
+    <a href="/?v=paypage" data-v="paypage"><svg class="i"><use href="#i-card"/></svg>Payment Page<em>New</em></a>
+    <a href="/?v=qrbrand" data-v="qrbrand"><svg class="i"><use href="#i-brush"/></svg>QR Branding</a>
+    <div class="ng">Integration</div>
+    <a href="/?v=apps" data-v="apps"><svg class="i"><use href="#i-plug"/></svg>Connect Apps</a>
+    <a href="/?v=webhook" data-v="webhook"><svg class="i"><use href="#i-hook"/></svg>Webhook<em>New</em></a>
+    <a href="/?v=sandbox" data-v="sandbox"><svg class="i"><use href="#i-flask"/></svg>Sandbox<em>New</em></a>
+    <a href="/?v=docs" data-v="docs"><svg class="i"><use href="#i-book"/></svg>API Docs</a>
+    <a href="/?v=setup" data-v="setup"><svg class="i"><use href="#i-wrench"/></svg>Setup Service</a>
+    <div class="ng">Account</div>
+    <a href="/?v=plan" data-v="plan"><svg class="i"><use href="#i-plan"/></svg>My Plan</a>
+    <a href="/?v=pricing" data-v="pricing"><svg class="i"><use href="#i-tag"/></svg>Pricing</a>
+    <a href="/?v=referral" data-v="referral"><svg class="i"><use href="#i-users"/></svg>Referral Program</a>
+    <a href="/?v=account" data-v="account"><svg class="i"><use href="#i-user"/></svg>Account</a>
+    <div class="ng">Help</div>
+    <a href="/?v=feedback" data-v="feedback"><svg class="i"><use href="#i-msg"/></svg>Feedback</a>
+    <a href="/?v=changelog" data-v="changelog"><svg class="i"><use href="#i-clock"/></svg>Changelog</a>
+    <a href="/?v=admin" data-v="admin" class="only-admin"><svg class="i"><use href="#i-gear"/></svg>Admin</a>
+  </nav>
+  <nav class="nav nav-a" id="adminNav" aria-label="Admin"></nav>
+  <button type="button" class="inst" id="installBtn" hidden><svg class="i"><use href="#i-down"/></svg>Install app</button>
+  <div class="side-f"><a class="only-out" href="/?v=login"><svg class="i"><use href="#i-login"/></svg>Login / Sign up</a><button type="button" class="only-in" id="logoutBtn"><svg class="i"><use href="#i-logout"/></svg>Log out</button><button type="button" class="ic" data-theme-btn aria-label="Dark or light"><svg class="i"><use href="#i-moon"/></svg></button></div>
+</aside>
+<main class="main" id="main" tabindex="-1">
+  <div class="insbar" id="installBar" hidden></div>
+  <div id="bar"></div>
+  <section class="view" id="v-home">{{> partials/home.html}}</section>
+  <section class="view" id="v-dashboard"></section>
+  <section class="view" id="v-transactions"></section>
+  <section class="view" id="v-wallet"></section>
+  <section class="view" id="v-paypage"></section>
+  <section class="view" id="v-qrbrand"></section>
+  <section class="view" id="v-apps"></section>
+  <section class="view" id="v-webhook"></section>
+  <section class="view" id="v-sandbox"></section>
+  <section class="view" id="v-docs">{{> partials/docs.html}}</section>
+  <section class="view" id="v-setup"></section>
+  <section class="view" id="v-plan"></section>
+  <section class="view" id="v-pricing"></section>
+  <section class="view" id="v-referral"></section>
+  <section class="view" id="v-account"></section>
+  <section class="view" id="v-feedback"></section>
+  <section class="view" id="v-changelog"></section>
+  <section class="view" id="v-admin"></section>
+  <noscript><p class="empty">This page needs JavaScript. The API docs are also here: <a href="/docs.md">docs.md</a></p></noscript>
+  {{> partials/footer.html}}
+</main>
+<nav class="tabbar" aria-label="Quick menu">
+  <a href="/" data-v="home"><svg class="i"><use href="#i-home"/></svg>Home</a>
+  <a href="/?v=wallet" data-v="wallet"><svg class="i"><use href="#i-wallet"/></svg>Wallet</a>
+  <a href="/?v=apps" data-v="apps" class="mid"><span><svg class="i"><use href="#i-plus"/></svg></span>Connect App</a>
+  <a href="/?v=docs" data-v="docs"><svg class="i"><use href="#i-code"/></svg>API Docs</a>
+  <a href="/?v=account" data-v="account"><svg class="i"><use href="#i-user"/></svg>Account</a>
+</nav>
+<nav class="tabbar tab-a" id="adminTabs" aria-label="Admin quick menu"></nav>
+<button type="button" class="fab" id="fab" aria-label="Contact support" hidden><svg class="i"><use href="#i-msg"/></svg></button>
+<div id="toasts" aria-live="polite"></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

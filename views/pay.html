@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>{{> partials/head.html}}<link rel="stylesheet" href="/css/pay.css"></head>
+<body data-kind="{{KIND}}" data-ref="{{REF}}" data-color="{{COLOR}}">
+{{> partials/icons.html}}
+<main class="sheet" id="sheet" aria-live="polite">
+  <header class="ph"><i class="cut" aria-hidden="true"></i><img id="logo" alt="" width="44" height="44" hidden><div class="who"><b id="shop">{{NAME}}</b><span><svg class="i"><use href="#i-shield"/></svg>Secure UPI payment</span></div><button type="button" class="x" id="close" aria-label="Close" hidden><svg class="i"><use href="#i-x"/></svg></button><div class="amt" id="amtBox" hidden><small>Amount to pay</small><strong id="amt"></strong></div></header>
+  <div class="testbar" id="testbar" hidden>Test mode. No real money.</div>
+  <div class="body" id="body"><div class="load"><i></i></div></div>
+  <footer id="foot"></footer>
+</main>
+<noscript><p>This payment page needs JavaScript.</p></noscript>
+<script type="module" src="/js/pay.js"></script>
+</body>
+</html>
